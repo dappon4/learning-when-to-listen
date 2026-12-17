@@ -1,0 +1,11 @@
+/outputs/
+/outputs-smoke/
+/.autoresearch/
+/.venv/
+__pycache__/
+.pytest_cache/
+
+outputs-smoke
+paper
+.autoresearch
+.pytest_cache
